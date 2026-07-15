@@ -29,8 +29,8 @@
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
 
 // ─── 🔧 PASTE YOUR VALUES HERE ───────────────────────────────────────────────
-const SUPABASE_URL  = 'YOUR_SUPABASE_URL';
-const SUPABASE_ANON = 'YOUR_SUPABASE_ANON_KEY';
+const SUPABASE_URL  = 'https://puajhldunbhivfxegdvv.supabase.co/rest/v1/';
+const SUPABASE_ANON = 'sb_publishable_ur8nZ6E45m5bJySXJ_SKdA_vUBMj0YH';
 // ─────────────────────────────────────────────────────────────────────────────
 
 export const supabase = createClient(SUPABASE_URL, SUPABASE_ANON);
