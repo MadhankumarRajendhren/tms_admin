@@ -1,0 +1,108 @@
+/* =====================================================================
+   style.css — TMS Admin Dashboard custom styles
+   Tailwind CDN handles utilities; this file adds:
+   • Custom scrollbar
+   • Sidebar transitions
+   • Table overflow helpers
+   • Form focus rings
+   • Animation keyframes
+   • Dark/light toggle helpers
+   ===================================================================== */
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #1e293b; }
+::-webkit-scrollbar-thumb { background: #475569; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #64748b; }
+
+/* Sidebar nav active state */
+.nav-active {
+  background-color: rgba(59,130,246,0.15) !important;
+  color: #60a5fa !important;
+  border-left: 3px solid #3b82f6;
+}
+
+/* Table horizontal scroll on mobile */
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+/* Smooth sidebar slide */
+#sidebar { transition: transform 0.25s cubic-bezier(.4,0,.2,1); }
+
+/* Upload progress bar pulse */
+@keyframes progress-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+.progress-bar-animated { animation: progress-pulse 1.5s ease-in-out infinite; }
+
+/* Skeleton shimmer for loading rows */
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, #1e293b 25%, #334155 50%, #1e293b 75%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+  border-radius: 6px;
+}
+
+/* Modal backdrop */
+.modal-backdrop {
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(4px);
+}
+
+/* Card hover lift */
+.stat-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.35);
+}
+
+/* Floating label feel for inputs */
+.form-input {
+  background: rgba(255,255,255,0.04);
+  transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
+}
+.form-input:focus {
+  background: rgba(255,255,255,0.07);
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.25);
+  outline: none;
+}
+
+/* Drop zone active state */
+.drop-zone-active {
+  border-color: #3b82f6 !important;
+  background: rgba(59,130,246,0.05) !important;
+}
+
+/* Toast container positioning */
+#toast-wrap {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 360px;
+  width: calc(100vw - 48px);
+}
+
+/* Responsive table cells — hide low-priority cols on small screens */
+@media (max-width: 768px) {
+  .col-location, .col-date { display: none; }
+}
+@media (max-width: 640px) {
+  .col-category { display: none; }
+}
+
+/* Dark card glass effect */
+.glass-card {
+  background: rgba(30, 41, 59, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.06);
+}

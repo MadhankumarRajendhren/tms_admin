@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Login — TMS Constructions</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+<script>tailwind.config = { darkMode:'class', theme:{ extend:{ colors:{ brand:{ DEFAULT:'#3b82f6', dark:'#2563eb' } } } } }</script>
+<style>
+  body { background: #0f172a; }
+  .login-bg {
+    background: radial-gradient(ellipse at 20% 50%, rgba(59,130,246,0.08) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 20%, rgba(99,102,241,0.06) 0%, transparent 50%),
+                #0f172a;
+    min-height: 100vh;
+  }
+  .grid-overlay {
+    background-image: linear-gradient(rgba(59,130,246,0.04) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(59,130,246,0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+</style>
+</head>
+<body class="login-bg text-slate-100 antialiased">
+<div class="grid-overlay fixed inset-0 pointer-events-none"></div>
+
+<!-- MAIN CARD -->
+<div class="min-h-screen flex items-center justify-center p-4 relative z-10">
+  <div class="w-full max-w-md">
+
+    <!-- Logo + heading -->
+    <div class="text-center mb-8">
+      <img src="data:image/png;base64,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" alt="TMS Constructions" class="h-10 mx-auto mb-5" width="98" height="40">
+      <h1 class="text-2xl font-bold text-slate-100">Admin Dashboard</h1>
+      <p class="text-slate-400 text-sm mt-1">Sign in to manage your projects</p>
+    </div>
+
+    <!-- Card -->
+    <div class="glass-card rounded-2xl p-8 shadow-2xl">
+
+      <!-- Error banner (hidden by default) -->
+      <div id="login-error" class="hidden mb-5 flex items-center gap-2 px-4 py-3 bg-red-500/15 border border-red-500/30 text-red-400 text-sm rounded-xl">
+        <span>⚠️</span><span id="login-error-msg"></span>
+      </div>
+
+      <form id="login-form" class="space-y-5" novalidate>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-400 uppercase tracking-widest mb-2">Email Address</label>
+          <input id="login-email" type="email" autocomplete="username" required
+            placeholder="admin@tmsconstructionservices.com"
+            class="form-input w-full px-4 py-3 rounded-xl border border-slate-600 text-slate-100 placeholder-slate-500 text-sm">
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-400 uppercase tracking-widest mb-2">Password</label>
+          <div class="relative">
+            <input id="login-password" type="password" autocomplete="current-password" required
+              placeholder="••••••••"
+              class="form-input w-full px-4 py-3 pr-11 rounded-xl border border-slate-600 text-slate-100 placeholder-slate-500 text-sm">
+            <button type="button" id="toggle-pw" class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-500 hover:text-slate-300 text-base">👁</button>
+          </div>
+        </div>
+
+        <button type="submit" id="login-btn"
+          class="w-full py-3 bg-blue-600 hover:bg-blue-500 active:bg-blue-700 text-white font-bold rounded-xl text-sm transition-all duration-150 flex items-center justify-center gap-2 disabled:opacity-60">
+          <span id="login-btn-text">Sign In</span>
+          <svg id="login-spinner" class="hidden animate-spin w-4 h-4" fill="none" viewBox="0 0 24 24">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.4 0 0 5.4 0 12h4z"/>
+          </svg>
+        </button>
+
+      </form>
+
+      <p class="mt-6 text-center text-xs text-slate-500">🔒 Secured by Supabase Authentication</p>
+    </div>
+
+    <p class="mt-6 text-center text-xs text-slate-600">TMS Construction Services · Salem, Tamil Nadu</p>
+  </div>
+</div>
+
+<div id="toast-wrap"></div>
+
+<script type="module">
+import { signIn } from './auth.js';
+
+const form   = document.getElementById('login-form');
+const errBox = document.getElementById('login-error');
+const errMsg = document.getElementById('login-error-msg');
+const btn    = document.getElementById('login-btn');
+const btnTxt = document.getElementById('login-btn-text');
+const spin   = document.getElementById('login-spinner');
+const pwInput = document.getElementById('login-password');
+document.getElementById('toggle-pw').addEventListener('click', () => {
+  pwInput.type = pwInput.type === 'password' ? 'text' : 'password';
+});
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const email    = document.getElementById('login-email').value.trim();
+  const password = pwInput.value;
+
+  errBox.classList.add('hidden');
+  btn.disabled = true; btnTxt.textContent = 'Signing in…'; spin.classList.remove('hidden');
+
+  const { session, error } = await signIn(email, password);
+
+  if (error) {
+    const friendly = {
+      'Invalid login credentials': 'Incorrect email or password.',
+      'Email not confirmed':       'Please confirm your email before signing in.',
+    };
+    errMsg.textContent = friendly[error.message] || error.message;
+    errBox.classList.remove('hidden');
+    btn.disabled = false; btnTxt.textContent = 'Sign In'; spin.classList.add('hidden');
+  } else {
+    window.location.href = 'dashboard.html';
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — TMS Admin</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAMT0lEQVR4nO1ae2wc93H+Zn57L94dSfFxR0oURTEKFVpUordky7ZkwWrsuk5jB0aKtEVRF26DAn0grv/wH0UKFC1iIEDROn3ESOCiLQI7SdvIcR2jUWRbVh1Hsiw/JKqURJ34fkl8iDzeY/c30z/2jqQknkhKimgXHpAAubjdnW/mm29mZ49EBB9n4+V24GbtEwDLbZ8AWG77BMByG0OX24WbMwYttws3Zx97Cjk3c7JVQBWA4WXL4w0CsApDcJgAAqCqVnRZYCyZQqIQhcNERAd6cl/+15P/frSbiBzDCli53ZpAS5pGVcFMAF7rTn/zw6m3xnX8g/9F39Duz1Q/+Sstj+xoBKB6WzEsAYACTNQ+kvnGz4cPpKYpEq6sjEyc7sz2DWYzeeTdu1sTTz284aHNDQTQ7WLTYgFYVcP8Ruryr7941iWujIVNWRjRyER7Z7ZnwDGA52UyLvL2qw/d8Y+P77BW+LaUxGJrQBUEDKXdaU+rywKi8KwCTExQFVGriEVDHDQdAxMArtteCLeOZgsDUEAURGRFA4aNIU8LFCGADYMJRAQSVQGFA2aBK4oHZqjiVkwBCwCwokxkmIjIMKkfOgIIBBAT2KjC90VBUL1uESsATA2h9ziYAYbe7ANtSQCiqgrH8FRenjk+tuPvjv/wWA8zMxOBiEh9wWGGymwoCQCsQhVWrsVCUEH5SmTH8PozUA9sIPZmAJRsZIYZwIunRp95e6QjQ/mhqcf+qetTDZVloZiaMDEJVFWhAlVCUXeIQWwIMIUe51m5osERQwXr7sfURfzzw3jsecTrYD3wQsQrYfNkwA/bu/1TX/hex+8eSKXGc9VhigVNKGhSA+Pp7p50z4C4HhFBFaqYaV5EECGVN/oye/+l449f+GBkMusYBiBzGxwxrItNv4GWB/Rb2zF8Gsa54TzMA8CnyB8e6Pxx+6UVESfskGchompt0ACimb6B6Z4+MgwACoUCAhWxXriq/F2v7NH/SB0dyDz76pktf/HTbx86B8CYK+d2dmBd3P0naH1Yn70T/e/dIAYtVQOqAUOxsGNFxVdQVUDVCsQSASKkIBFAfX5wOBSsq4s01LuBUEClPMjRWKhvIvfV59669y//+8iZYb1KPMlALD38t1jRKM89iItnYJwl1zSVAkAEggBEha5KzKRKUBIha6GioiqKAgYNJhNORRyqJOLTyrM2xIiWh4+cHPzKPxzJucJMsxh8BpoAffFZTA3r976CzETh4FKstIwqfN+ZiZiJABWIhVg/TqpQUShIBX5BixARkT+filoRseJZEzYOzzcj+RLUvIc2f0k7j+t/PQXipTaHUgAURAr4SkJEIKgKFWRHCvjgo5JieyAi8mtIRdV6sBZqRTyadetK/1QBpe2/h1hE33ke7S8tVVhLASj4LVAoRLXAKl80tZAEvzZURVWp2MoKgFVhXfLT5XOPZq885z4MEJruRvVaQPVnfwU3CzaLz0PJDPjkLzQsUZ25r4qKFIejQgZItUC5mSSIheeiAFVLTkb+J4NRqv40jKP9J3D6ZSLComfkkhnwaQPMDg5aGBOUVAuHAGgB6twfYoa1ZL1iRRLxzOWujZVCVcOVsAKQfvgDxRLG8ZJFPHvD2WsV+q5PFQKomGdlKg5EM14JxBYAEOkM4Gu5QQwiTA6ACE5Y+99HbpIWzaLSRQxQkTh+WAsXpFlx1WJ7IPXxUvFcX3J8SAQQuHijq0KrAiKMpdD3LoJlYKbMqDc+4Mpi1z3XmUZp9mbEID/GBCUoVAv/ERNmYj/jPwgqBCU/usaQE5gvSgoVItKf/TXSl8AOIGDDwVB6OieLawjXoxDmxMtXd1F/+lEClEhBWsxCwR/feUD94YcLJUFXc1ohFkRkAnLkWT32PJWtgAqsq7F6U7lqoDeVmc5cc9YSANDsHzORKAz+BYb4v6RSzJUWkRTUiYiY2TFMRJ6VWb/FAzGMAy8rrzytLz9J4XKFEjuUz9D6B0DOhc6zrudhESuC6+2FCl4WMRBQKGI/9Vbg+KpExRFAGTAMw3BVXVE7nYcCbGKhSlILGDIOALgZbT+gr38TfccRqVIIsYN8WuMr+e4/ujQ23tXVvXdfaMHwXw+A33uhqqQivoJSAUORUf4xghomxxCAnNWc9QRW8rqizNnQXLdjXeKetjXbWpLBIFQF/Se0/cd66gCGToIDiNaQWnAAuSklxmPfpXj9Gz/8fiAYikQiqrogi0pnQGcoPSOAVwglMzGUAVfUncykp/KRmGmocNrqozvXVm+pXbOxbl9dBADgjSL1qpw9hPOHdfCU5qYoGKFIlQJQC+siM6a16+nRb3PznuPHfvH+Byf3798PQESYF3jovU4GfF8VCiIQs3+QGWRYQJN5yefEptPJ8tC2z9Tfs+VTu1tWtq0KVvrnZ/rRe9h2vuVdOIqRdp4aJPEoEEagjGIJgoU3Te60impVM2150tz3FJzokTffePPNIxWVFW0bN6KY5xsE4G8jCj1XlQmOIVXKZFxks9GkuyUZ2FMX2fOr925aGasOAgAmL+DUO975n9ueYxju4PRFEjFOkIIRlFUBCi+L3ARZi0BQyldR4w7T9gg2/BpMtH9w6PChH3V1dXue3bd7d2VlpYglWnhpUhoAzRBGDcNVyky7ht27WmoeubPlgTs3tCVCAJAZwLmD7pnXpOcoXTrHmVEScZwQAmWI1kAFboZylzWrcEKoqNPEPbxmF63by6u3gSM5oLvz/MkT73SmUtaK67lbt27duXOXiCzG+xIACkpICjJMOcXFvCaizm8+sP537rtjx5pyALjULq+/4p09iP4TNHWRIE4ggkAZorUQD26GsuMqqsEyVKxG/UZu2kVr78LKjTAxAGPT3kBHZ9f5s7093aNj48QMkLWyc+eu+/fvV5HF7/TmA0AA4Ev4aNYmKkJ/urni8S0t9UFguk/e/I73/n/SwPuUmzTGIBhDrNaPNDJjgCJSron1qN/ETXdR0y4kWgEjwFg6P3Suq7871d/XOzo2ls3lCGQcxziO53lVVVX33LuntbVVRZa0WC1JIQEu5+XxrdV/vq+5KQoMvpc//Pc4/RJPDhsTQCiOeBI2j/w0chMwYV3RRI07zKf3Ye1uVK0D4AKjo5NDH57u674wNDgwPjGRy+VB5DgOMwcCQdd1Xdetqand+NnPbtq0KRQKichiCveKaM+73BXgwX/reKy14olt9Zjqz//k6/TeC+ymES6HCcO6lJ9SyWu4EnVtvP7z3LIfq7cCjgtcHBnr6zrf39M1PDw0cfmy63ogdhxjjAPA81zrWTYcj5c3Nja2tLQ0rV0bCAQAiLW0kGguCgABedH+y9mmFWX2ve/Ly0/yeC+iVWSCyKeRm9RQVBu2c9sXecNDWLEOwFja7U2dudB5dnCg//LklOt5xhhfwq2IWKuAY5xoNFpdXV2/sn716sb6+vpwOOzf0Vq7oN4vAQAAUgt2vEPfwCtPcyiGYFRzE3BzqG5G2yNm22+h7nMABi9NpDpOdaU6h0dGMtkcioO2qqqKMSYcDsdi8dpEIplMJpPJmpqasrKymbuIv9FYnNosBYAK2Mjhv8GPvoZ4DXkZ5NO68nO08/d5+28jEB+byp05deLcmY7hkZFcLu/77Q9doVCovKK8tqY2WVeXTCSra6pjsdhcWov4D9D+HH4LXiBcA0AsGUfOvabfeRDBMsqOadU62vNnfOcTAHf39H1w4lgqlZqcTFsRIgoEAvF4rLY2kUgm6+vqahOJ8vJyY2YXnVq0wr7lVr+6uUqFFMzqZfXVp2Fdkrze+zXz+a8jUH4+lXrn7bdSF7qyuVwgEIjF47W1tatWrWpYvTqZTEaj0SuC4Ie54DDNLIsWtuLEeKMAxJIJyKmX0PkLSjTj0W+Z9Q9eHB1//eAL7e2nFVRTU9O6obG5ubmhoaGysvIqj+e6u1Q1LNjSz7qSQj77n7sfY738xCtU1Xz07f85ePAQiFtaWlrvuKNpTVM0Fp3X6Rtx91bYnAyogg0meslN8x+8aiubDvzgxXPnL2zfsXPT5s21tbX+p2bosbx+z9icDKiADQY/hHVziU0Hf/KSEu/de188Hocveao30Gh+2UbWytw4+o9YqfOdjhNobGwEYK39iAR7Xpu/DxAbAGItPsKu+1byRfdinkc/CnadvdDHwHv8P/jC0ycA5rXb+I2bXw6A21g/H3sK/R/5EnEibxmJOwAAAABJRU5ErkJggg==">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+<script>tailwind.config = { darkMode:'class', theme:{ extend:{} } }</script>
+<style>body{background:#0f172a;}</style>
+</head>
+<body class="text-slate-100 antialiased min-h-screen flex">
+
+<!-- ════════ SIDEBAR ════════ -->
+<aside id="sidebar"
+  class="fixed lg:static inset-y-0 left-0 z-40 w-64 bg-slate-900 border-r border-slate-700/50 flex flex-col -translate-x-full lg:translate-x-0">
+
+  <!-- Logo -->
+  <div class="p-5 border-b border-slate-700/50 flex items-center gap-3">
+    <img src="data:image/png;base64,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" alt="TMS" class="h-8" width="78" height="32">
+    <span class="text-xs text-slate-500 font-semibold uppercase tracking-widest leading-tight">Admin<br>Panel</span>
+  </div>
+
+  <!-- Nav -->
+  <nav class="flex-1 p-3 space-y-1 overflow-y-auto">
+    <button data-view="overview" class="nav-link nav-active w-full flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:bg-slate-700/50 transition-colors">
+      <span class="text-base">📊</span> Overview
+    </button>
+    <button data-view="projects" class="nav-link w-full flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:bg-slate-700/50 transition-colors">
+      <span class="text-base">🏗️</span> All Projects
+    </button>
+    <button data-view="ongoing" class="nav-link w-full flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:bg-slate-700/50 transition-colors">
+      <span class="text-base">🔨</span> Ongoing
+    </button>
+    <button data-view="completed" class="nav-link w-full flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:bg-slate-700/50 transition-colors">
+      <span class="text-base">✅</span> Completed
+    </button>
+    <button data-view="featured" class="nav-link w-full flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:bg-slate-700/50 transition-colors">
+      <span class="text-base">⭐</span> Featured
+    </button>
+    <div class="h-px bg-slate-700/50 my-2"></div>
+    <a href="index.html" target="_blank" class="w-full flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:bg-slate-700/50 transition-colors">
+      <span class="text-base">🌐</span> View Public Site
+    </a>
+  </nav>
+
+  <!-- User footer -->
+  <div class="p-4 border-t border-slate-700/50">
+    <div class="flex items-center gap-3 mb-3 px-2">
+      <div id="user-avatar" class="w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center text-sm font-bold flex-shrink-0">A</div>
+      <div class="overflow-hidden">
+        <div id="user-email" class="text-xs font-semibold text-slate-200 truncate">admin@tms.com</div>
+        <div class="text-xs text-slate-500">Administrator</div>
+      </div>
+    </div>
+    <button id="btn-sign-out"
+      class="w-full flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-semibold text-red-400 bg-red-500/10 border border-red-500/20 hover:bg-red-500/20 transition-colors">
+      🚪 Sign Out
+    </button>
+  </div>
+</aside>
+
+<!-- Sidebar overlay (mobile) -->
+<div id="sidebar-overlay" class="fixed inset-0 bg-black/50 z-30 hidden lg:hidden" onclick="document.getElementById('sidebar').classList.add('-translate-x-full');this.classList.add('hidden')"></div>
+
+<!-- ════════ MAIN AREA ════════ -->
+<div class="flex-1 flex flex-col min-h-screen overflow-hidden">
+
+  <!-- Top bar -->
+  <header class="h-16 bg-slate-900/80 backdrop-blur border-b border-slate-700/50 flex items-center justify-between px-5 sticky top-0 z-20">
+    <div class="flex items-center gap-3">
+      <button id="btn-sidebar-toggle"
+        class="lg:hidden p-2 rounded-lg text-slate-400 hover:text-slate-100 hover:bg-slate-700/50"
+        onclick="const sb=document.getElementById('sidebar');const ov=document.getElementById('sidebar-overlay');sb.classList.toggle('-translate-x-full');ov.classList.toggle('hidden')">
+        ☰
+      </button>
+      <h1 class="font-bold text-slate-100 text-lg">Project Management</h1>
+    </div>
+    <button id="btn-add-project"
+      class="flex items-center gap-2 px-4 py-2 bg-blue-600 hover:bg-blue-500 text-white text-sm font-bold rounded-xl transition-colors shadow-lg shadow-blue-500/20">
+      <span class="text-base">＋</span> Add Project
+    </button>
+  </header>
+
+  <!-- Content -->
+  <main class="flex-1 overflow-y-auto p-5 lg:p-7 space-y-6">
+
+    <!-- ── OVERVIEW VIEW ── -->
+    <div id="view-overview" class="view-panel space-y-6">
+
+      <!-- Stat cards -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="stat-card glass-card rounded-2xl p-5">
+          <div class="text-2xl mb-3">📁</div>
+          <div id="stat-total" class="text-3xl font-black text-slate-100">0</div>
+          <div class="text-xs text-slate-400 font-semibold uppercase tracking-widest mt-1">Total Projects</div>
+          <div class="mt-3 h-1 bg-blue-500/30 rounded-full"><div class="h-full bg-blue-500 rounded-full w-full"></div></div>
+        </div>
+        <div class="stat-card glass-card rounded-2xl p-5">
+          <div class="text-2xl mb-3">🔨</div>
+          <div id="stat-ongoing" class="text-3xl font-black text-amber-400">0</div>
+          <div class="text-xs text-slate-400 font-semibold uppercase tracking-widest mt-1">Ongoing</div>
+          <div class="mt-3 h-1 bg-amber-500/30 rounded-full"><div class="h-full bg-amber-500 rounded-full w-3/4"></div></div>
+        </div>
+        <div class="stat-card glass-card rounded-2xl p-5">
+          <div class="text-2xl mb-3">✅</div>
+          <div id="stat-completed" class="text-3xl font-black text-emerald-400">0</div>
+          <div class="text-xs text-slate-400 font-semibold uppercase tracking-widest mt-1">Completed</div>
+          <div class="mt-3 h-1 bg-emerald-500/30 rounded-full"><div class="h-full bg-emerald-500 rounded-full w-full"></div></div>
+        </div>
+        <div class="stat-card glass-card rounded-2xl p-5">
+          <div class="text-2xl mb-3">⭐</div>
+          <div id="stat-featured" class="text-3xl font-black text-yellow-400">0</div>
+          <div class="text-xs text-slate-400 font-semibold uppercase tracking-widest mt-1">Featured</div>
+          <div class="mt-3 h-1 bg-yellow-500/30 rounded-full"><div class="h-full bg-yellow-500 rounded-full w-1/2"></div></div>
+        </div>
+      </div>
+
+      <!-- Recent projects mini-table -->
+      <div class="glass-card rounded-2xl overflow-hidden">
+        <div class="px-5 py-4 border-b border-slate-700/50 flex items-center justify-between">
+          <h2 class="font-bold text-slate-100">Recent Projects</h2>
+          <button class="nav-link text-xs text-blue-400 hover:text-blue-300 font-semibold" data-view="projects">View all →</button>
+        </div>
+        <div id="table-loading-overview" class="p-8 text-center text-slate-500 text-sm">Loading projects…</div>
+        <div id="overview-recent" class="hidden table-scroll">
+          <table class="w-full text-sm"><thead><tr class="border-b border-slate-700/50">
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase tracking-wide">Project</th>
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase tracking-wide col-category">Category</th>
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase tracking-wide">Status</th>
+          </tr></thead>
+          <tbody id="overview-tbody"></tbody></table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── PROJECTS VIEW (All / Ongoing / Completed / Featured) ── -->
+    <div id="view-projects" class="view-panel hidden space-y-5">
+      <!-- Search + Filters -->
+      <div class="glass-card rounded-2xl p-4 flex flex-wrap gap-3">
+        <input id="search-input" type="text" placeholder="Search by name, location, category…"
+          class="form-input flex-1 min-w-[200px] px-4 py-2.5 rounded-xl border border-slate-600 text-slate-100 placeholder-slate-500 text-sm">
+        <select id="filter-category" class="form-input px-3 py-2.5 rounded-xl border border-slate-600 text-slate-300 text-sm">
+          <option value="">All Categories</option>
+          <option>Residential</option>
+          <option>Commercial</option>
+          <option>Industrial</option>
+          <option>Civil Works</option>
+          <option>Township</option>
+          <option>Infrastructure</option>
+        </select>
+        <select id="filter-status" class="form-input px-3 py-2.5 rounded-xl border border-slate-600 text-slate-300 text-sm">
+          <option value="">All Status</option>
+          <option>Ongoing</option>
+          <option>Completed</option>
+        </select>
+        <select id="filter-featured" class="form-input px-3 py-2.5 rounded-xl border border-slate-600 text-slate-300 text-sm">
+          <option value="">All Projects</option>
+          <option value="true">Featured Only</option>
+          <option value="false">Non-Featured</option>
+        </select>
+      </div>
+
+      <!-- Table -->
+      <div class="glass-card rounded-2xl overflow-hidden">
+        <div id="table-loading" class="p-10 text-center">
+          <div class="inline-block w-8 h-8 border-2 border-blue-500 border-t-transparent rounded-full animate-spin mb-3"></div>
+          <div class="text-sm text-slate-400">Loading projects…</div>
+        </div>
+        <div id="projects-table-wrap" class="hidden table-scroll">
+          <table class="w-full text-sm">
+            <thead>
+              <tr class="border-b border-slate-700/50">
+                <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase tracking-wide w-14">Photo</th>
+                <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase tracking-wide">Title</th>
+                <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase tracking-wide col-category">Category</th>
+                <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase tracking-wide col-location">Location</th>
+                <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase tracking-wide">Status</th>
+                <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase tracking-wide col-date">Date</th>
+                <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase tracking-wide">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="projects-tbody"></tbody>
+          </table>
+        </div>
+        <!-- Empty state -->
+        <div id="empty-state" class="hidden p-16 text-center">
+          <div class="text-5xl mb-4 opacity-40">🏗️</div>
+          <h3 class="text-slate-300 font-semibold mb-2">No projects yet</h3>
+          <p class="text-slate-500 text-sm mb-5">Add your first project to get started.</p>
+          <button id="btn-add-project-empty"
+            class="px-5 py-2.5 bg-blue-600 hover:bg-blue-500 text-white text-sm font-bold rounded-xl transition-colors">
+            ＋ Add Project
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── ONGOING VIEW ── -->
+    <div id="view-ongoing" class="view-panel hidden">
+      <div class="glass-card rounded-2xl overflow-hidden table-scroll">
+        <div class="px-5 py-4 border-b border-slate-700/50"><h2 class="font-bold text-slate-100">🔨 Ongoing Projects</h2></div>
+        <table class="w-full text-sm">
+          <thead><tr class="border-b border-slate-700/50">
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase w-14">Photo</th>
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase">Title</th>
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase col-category">Category</th>
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase">Actions</th>
+          </tr></thead>
+          <tbody id="tbody-ongoing"></tbody>
+        </table>
+        <div id="empty-ongoing" class="hidden p-12 text-center text-slate-500 text-sm">No ongoing projects.</div>
+      </div>
+    </div>
+
+    <!-- ── COMPLETED VIEW ── -->
+    <div id="view-completed" class="view-panel hidden">
+      <div class="glass-card rounded-2xl overflow-hidden table-scroll">
+        <div class="px-5 py-4 border-b border-slate-700/50"><h2 class="font-bold text-slate-100">✅ Completed Projects</h2></div>
+        <table class="w-full text-sm">
+          <thead><tr class="border-b border-slate-700/50">
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase w-14">Photo</th>
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase">Title</th>
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase col-category">Category</th>
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase col-date">Completed</th>
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase">Actions</th>
+          </tr></thead>
+          <tbody id="tbody-completed"></tbody>
+        </table>
+        <div id="empty-completed" class="hidden p-12 text-center text-slate-500 text-sm">No completed projects.</div>
+      </div>
+    </div>
+
+    <!-- ── FEATURED VIEW ── -->
+    <div id="view-featured" class="view-panel hidden">
+      <div class="glass-card rounded-2xl overflow-hidden table-scroll">
+        <div class="px-5 py-4 border-b border-slate-700/50"><h2 class="font-bold text-slate-100">⭐ Featured Projects</h2></div>
+        <table class="w-full text-sm">
+          <thead><tr class="border-b border-slate-700/50">
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase w-14">Photo</th>
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase">Title</th>
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase col-category">Category</th>
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase">Status</th>
+            <th class="px-4 py-3 text-left text-xs font-semibold text-slate-400 uppercase">Actions</th>
+          </tr></thead>
+          <tbody id="tbody-featured"></tbody>
+        </table>
+        <div id="empty-featured" class="hidden p-12 text-center text-slate-500 text-sm">No featured projects — mark projects as featured in the edit form.</div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- ════════ ADD / EDIT MODAL ════════ -->
+<div id="project-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+  <div id="modal-overlay" class="absolute inset-0 modal-backdrop"></div>
+  <div class="relative z-10 w-full max-w-2xl max-h-[92vh] bg-slate-900 border border-slate-700/60 rounded-2xl flex flex-col shadow-2xl">
+
+    <!-- Modal header -->
+    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-700/50 flex-shrink-0">
+      <h2 id="modal-title" class="text-lg font-bold text-slate-100">Add New Project</h2>
+      <button onclick="document.getElementById('project-modal').classList.add('hidden');document.body.style.overflow=''"
+        class="w-8 h-8 rounded-full bg-slate-700 hover:bg-slate-600 text-slate-300 flex items-center justify-center text-sm transition-colors">✕</button>
+    </div>
+
+    <!-- Modal body (scrollable) -->
+    <div class="flex-1 overflow-y-auto px-6 py-5">
+      <form id="project-form" class="space-y-5" novalidate>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="sm:col-span-2">
+            <label class="block text-xs font-semibold text-slate-400 uppercase tracking-widest mb-1.5">Project Title *</label>
+            <input name="title" type="text" required placeholder="e.g. Residential Villa Complex"
+              class="form-input w-full px-4 py-2.5 rounded-xl border border-slate-600 text-slate-100 placeholder-slate-500 text-sm">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-400 uppercase tracking-widest mb-1.5">Category</label>
+            <select name="category" class="form-input w-full px-4 py-2.5 rounded-xl border border-slate-600 text-slate-300 text-sm">
+              <option value="">— Select —</option>
+              <option>Residential</option>
+              <option>Commercial</option>
+              <option>Industrial</option>
+              <option>Civil Works</option>
+              <option>Township</option>
+              <option>Infrastructure</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-400 uppercase tracking-widest mb-1.5">Location</label>
+            <input name="location" type="text" placeholder="e.g. Salem City, Tamil Nadu"
+              class="form-input w-full px-4 py-2.5 rounded-xl border border-slate-600 text-slate-100 placeholder-slate-500 text-sm">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-400 uppercase tracking-widest mb-1.5">Status</label>
+            <select name="status" class="form-input w-full px-4 py-2.5 rounded-xl border border-slate-600 text-slate-300 text-sm">
+              <option value="Ongoing">Ongoing</option>
+              <option value="Completed">Completed</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-400 uppercase tracking-widest mb-1.5">Client Name</label>
+            <input name="client_name" type="text" placeholder="Client or firm name"
+              class="form-input w-full px-4 py-2.5 rounded-xl border border-slate-600 text-slate-100 placeholder-slate-500 text-sm">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-400 uppercase tracking-widest mb-1.5">Completion Date</label>
+            <input name="completion_date" type="date"
+              class="form-input w-full px-4 py-2.5 rounded-xl border border-slate-600 text-slate-300 text-sm">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-400 uppercase tracking-widest mb-1.5">Featured Project</label>
+            <select name="featured" class="form-input w-full px-4 py-2.5 rounded-xl border border-slate-600 text-slate-300 text-sm">
+              <option value="false">No</option>
+              <option value="true">Yes — show on homepage</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-xs font-semibold text-slate-400 uppercase tracking-widest mb-1.5">Description</label>
+            <textarea name="description" rows="3" placeholder="Brief project description…"
+              class="form-input w-full px-4 py-2.5 rounded-xl border border-slate-600 text-slate-100 placeholder-slate-500 text-sm resize-none"></textarea>
+          </div>
+        </div>
+
+        <!-- Image upload -->
+        <div>
+          <label class="block text-xs font-semibold text-slate-400 uppercase tracking-widest mb-2">Project Photos</label>
+          <div id="drop-zone"
+            class="border-2 border-dashed border-slate-600 rounded-xl p-6 text-center cursor-pointer hover:border-blue-500 hover:bg-blue-500/5 transition-all select-none">
+            <input id="file-input" type="file" multiple accept="image/*" class="hidden">
+            <div class="text-3xl mb-2">📸</div>
+            <p class="text-sm text-slate-300 font-medium">Drop images here or <span class="text-blue-400">click to browse</span></p>
+            <p class="text-xs text-slate-500 mt-1">JPG, PNG, WebP · Multiple files · Uploaded to Cloudinary</p>
+          </div>
+
+          <!-- Upload progress -->
+          <div id="upload-progress-wrap" class="hidden mt-3">
+            <div class="flex items-center justify-between text-xs text-slate-400 mb-1.5">
+              <span>Uploading photos…</span>
+              <span id="upload-progress-text">0%</span>
+            </div>
+            <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
+              <div id="upload-progress-bar" class="h-full bg-blue-500 rounded-full progress-bar-animated transition-all" style="width:0%"></div>
+            </div>
+          </div>
+
+          <!-- Image preview grid -->
+          <div id="image-preview-grid" class="grid grid-cols-4 sm:grid-cols-6 gap-2 mt-3"></div>
+        </div>
+
+      </form>
+    </div>
+
+    <!-- Modal footer -->
+    <div class="flex items-center justify-end gap-3 px-6 py-4 border-t border-slate-700/50 flex-shrink-0">
+      <button id="btn-cancel-form"
+        class="px-5 py-2 rounded-xl text-sm font-semibold text-slate-400 bg-slate-700/50 hover:bg-slate-700 transition-colors">
+        Cancel
+      </button>
+      <button id="btn-submit-form" type="submit" form="project-form"
+        class="px-6 py-2 rounded-xl text-sm font-bold bg-blue-600 hover:bg-blue-500 text-white transition-colors disabled:opacity-60 flex items-center gap-2">
+        💾 Save Project
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ════════ DELETE CONFIRM ════════ -->
+<div id="delete-confirm-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+  <div id="delete-overlay" class="absolute inset-0 modal-backdrop"></div>
+  <div class="relative z-10 w-full max-w-sm bg-slate-900 border border-red-500/30 rounded-2xl p-6 text-center shadow-2xl">
+    <div class="text-4xl mb-4">⚠️</div>
+    <h3 class="text-lg font-bold text-slate-100 mb-2">Delete Project?</h3>
+    <p class="text-sm text-slate-400 mb-6">You are about to permanently delete <span id="delete-project-name" class="text-red-400 font-semibold"></span>. This cannot be undone.</p>
+    <div class="flex gap-3">
+      <button id="btn-cancel-delete"
+        class="flex-1 py-2.5 rounded-xl text-sm font-semibold bg-slate-700 hover:bg-slate-600 text-slate-300 transition-colors">
+        Cancel
+      </button>
+      <button id="btn-confirm-delete"
+        class="flex-1 py-2.5 rounded-xl text-sm font-bold bg-red-600 hover:bg-red-500 text-white transition-colors disabled:opacity-60">
+        Delete
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ════════ TOAST CONTAINER ════════ -->
+<div id="toast-wrap"></div>
+
+<script type="module">
+// Import main app logic — it self-initialises on load
+import './app.js';
+
+// Enhanced nav switching that also filters sub-views
+const allProjects = () => window._allProjects || [];
+
+// Expose for secondary views (populated by app.js after loadProjects)
+// app.js sets window._allProjects after every fetch
+document.querySelectorAll('.nav-link[data-view]').forEach(link => {
+  link.addEventListener('click', () => {
+    const view = link.dataset.view;
+    document.querySelectorAll('.view-panel').forEach(v => v.classList.add('hidden'));
+    document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('nav-active'));
+    link.classList.add('nav-active');
+    const panel = document.getElementById('view-' + view);
+    if (panel) panel.classList.remove('hidden');
+  });
+});
+</script>
+
+</body>
+</html>
