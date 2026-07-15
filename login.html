@@ -108,6 +108,9 @@ form.addEventListener('submit', async (e) => {
   btn.disabled = true; btnTxt.textContent = 'Signing in…'; spin.classList.remove('hidden');
 
   const { session, error } = await signIn(email, password);
+  console.log("Session:", session);
+console.log("Error:", error);
+  
 
   if (error) {
     const friendly = {
