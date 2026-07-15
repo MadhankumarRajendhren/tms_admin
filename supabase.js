@@ -29,7 +29,7 @@
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
 
 // ─── 🔧 PASTE YOUR VALUES HERE ───────────────────────────────────────────────
-const SUPABASE_URL  = 'https://puajhldunbhivfxegdvv.supabase.co/rest/v1/';
+const SUPABASE_URL  = 'https://puajhldunbhivfxegdvv.supabase.co';
 const SUPABASE_ANON = 'sb_publishable_ur8nZ6E45m5bJySXJ_SKdA_vUBMj0YH';
 // ─────────────────────────────────────────────────────────────────────────────
 
